@@ -168,6 +168,6 @@ Functions:
 
 ## Author
 
-Snehasish Nag
+Snehasish_Nag
 
 Embedded Systems | IoT | Electronics Enthusiast
